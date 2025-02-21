@@ -7,7 +7,7 @@
 
 ## 1. Required Configuration
 
-${\textsf{\color{#50bcdf}FModAudioManager}}$는 기본적으로 [FMod for unity](https://github.com/fmod/fmod-for-unity)를 필요로 합니다. 따라서 **Package Manager** 를 통해 **FMod for Unity** 를 프로젝트에 적용해야 합니다. 그런 다음 **Scene** 에서 기존 **Unity Audio API** 관련 컴포넌트들을 모두 제거하고, 원하는 ${\textsf{\color{#50bcdf}GameObject}}$에 ${\textsf{\color{#50bcdf}FModAudioManager}}$ 컴포넌트를 부착합니다. ( ${\textsf{\color{#50bcdf}FModAudioManager}}$는 **Scene** 이동으로 파괴되지 않으며, 복수로 존재할 수 없는 컴포넌트입니다. ) 또한 **3D Event** 를 사용할 경우 ${\textsf{\color{#50bcdf}FMOD Studio Listener}}$도 부착합니다.
+```FModAudioManager```는 기본적으로 [FMod for unity](https://github.com/fmod/fmod-for-unity)를 필요로 합니다. 따라서 **Package Manager** 를 통해 **FMod for Unity** 를 프로젝트에 적용해야 합니다. 그런 다음 **Scene** 에서 기존 **Unity Audio API** 관련 컴포넌트들을 모두 제거하고, 원하는 ```GameObject```에 ```FModAudioManager```컴포넌트를 부착합니다. ```FModAudioManager```는 **Scene** 이동으로 파괴되지 않으며, 복수로 존재할 수 없는 컴포넌트입니다. ) 또한 **3D Event** 를 사용할 경우 ```FMOD Studio Listener```도 부착합니다.
 <table><tr>
 <td><img width="600px" src="https://github.com/mamajuk/FModAudioManager-For-Unity/blob/main/Wiki_Data/wiki_image(1).png?raw=true"></td>
 <td><img src="https://github.com/mamajuk/FModAudioManager-For-Unity/blob/main/Wiki_Data/wiki_image(2).png?raw=true"></td>
