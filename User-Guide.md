@@ -31,21 +31,21 @@
 
 <table>
 <tr>
-<td>${\textsf{\color{green}FModBusType}}$: <br/>**Bus**들을 나타내는 열거형입니다.<br/><br/></td>
-<td>${\textsf{\color{green}FModBankType}}$: <br/>**Bank**들을 나타내는 열거형입니다.<br/><br/></td>
-<td>${\textsf{\color{green}FModGlobalParamType}}$: <br/>**Global Parameter**들을 나타내는 열거형입니다.<br/><br/></td>
-<td>${\textsf{\color{green}FModLocalParamType}}$: <br/>**Local Parameter**들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModBusType}}$: <br/>Bus들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModBankType}}$: <br/>Bank들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModGlobalParamType}}$: <br/>Global Parameter들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModLocalParamType}}$: <br/>Local Parameter들을 나타내는 열거형입니다.<br/><br/></td>
 </tr>
 
 <tr>
-<td>${\textsf{\color{#8CF562}FModParamValueRange}}$: <br/>**Parameter**들의 **Min**, **Max** 값이 보관된 구조체입니다.<br/><br/></td>
-<td>${\textsf{\color{green}FModBGMEventType}}$: <br/>**루트폴더** 이름이 **BGM**인 **Event**들을 나타내는 열거형입니다.<br/><br/></td>
-<td>${\textsf{\color{green}FModSFXEventType}}$: <br/>**루트폴더** 이름이 **SFX**인 **Event**들을 나타내는 열거형입니다.<br/><br/></td>
-<td>${\textsf{\color{green}FModNoGroupEventType}}$: <br/>**BGM**, **SFX**로 분류되지 못한 **Event**들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{#8CF562}FModParamValueRange}}$: <br/>Parameter들의 Min, Max 값이 보관된 구조체입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModBGMEventType}}$: <br/>루트폴더 이름이 BGM인 Event들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModSFXEventType}}$: <br/>루트폴더 이름이 SFX인 Event들을 나타내는 열거형입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModNoGroupEventType}}$: <br/>BGM, SFX로 분류되지 못한 Event들을 나타내는 열거형입니다.<br/><br/></td>
 </tr>
 
 <tr>
-<td>${\textsf{\color{#8CF562}FModParamLabel}}$: <br/>**Parameter**들의 **labled** 값이 보관된 구조체입니다.<br/><br/></td>
+<td>${\textsf{\color{#8CF562}FModParamLabel}}$: <br/>Parameter들의 labled 값이 보관된 구조체입니다.<br/><br/></td>
 </tr>
 
 </table>
