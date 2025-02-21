@@ -36,6 +36,9 @@ ${\textsf{\color{green}FModBGMEventType}}$: <br/>**루트폴더** 이름이 **BG
 ${\textsf{\color{green}FModSFXEventType}}$: <br/>**루트폴더** 이름이 **SFX**인 **Event**들을 나타내는 열거형입니다.<br/><br/>
 ${\textsf{\color{green}FModNoGroupEventType}}$: <br/>**BGM**, **SFX**로 분류되지 못한 **Event**들을 나타내는 열거형입니다.<br/><br/>
 
+( ※루트폴더 이름은 **FModAudioSettings Editor** 에서 **FMod Events > EventGroup RootFolder Settings** 를 통해 변경할 수 있습니다. )<br/>
+( ※ **Event**, **Bus**, **Parameter** 는 각각의 경로를 기반으로 이름이 결정됩니다. )
+
 ------------------------------------------------------------------------
 
 이후 **FMOD Studio Project** 에서 새로운 리소스가 추가 및 변경이 된다면, 위 과정을 통해 **열거형**, **구조체**를 갱신하면 됩니다. **Visual Studio** 와 같은 IDE를 통해 **C# Script**를 작성한다면, 열거형 및 구조체에 대한 코드 힌트가 표시되어 직관적인 스크립팅을 진행할 수 있습니다. 
@@ -43,3 +46,8 @@ ${\textsf{\color{green}FModNoGroupEventType}}$: <br/>**BGM**, **SFX**로 분류�
 <table><tr><td>
 <img src="https://github.com/mamajuk/FModAudioManager/blob/main/Readmy_Data/Readmy_Scripting.gif?raw=true">
 </td></tr></table>
+
+# Playing Event
+
+## 1. Playing SFX
+
