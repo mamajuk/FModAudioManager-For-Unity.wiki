@@ -61,23 +61,36 @@
 
 # ```How to Handle Events```
 
+## 1. 
+
+
+
+
 ## 1. Understanding FModEventInstance
 
-## 2. Playing BGM Event
+```FModEventInstance```는 기존 **FMOD for Unity** 의 **FMOD.Studio.EventInstance**의 불편한 점들을 개선한 **Warrper struct** 로, 특정 Event를 실행 및 제어할 수 있는 핵심 기능입니다. 사용자는 ```FModAudioManager.CreateInstance()```
 
-## 3. Playing SFX Event
+``` c#
+private FModEventInstance WaterStream;
 
-# ```How to Apply Event Parameters```
+private void Start()
+{
+    WaterStream = FModAudioManager.CreateInstance(FModSFXEventType.Water_Stream);
+    WaterStream.Play();
 
-# ```How to Handle Bus```
+}
 
-# ```How to Handle Bank```
+private void OnCollisionEnter(Collision collision)
+{
+   WaterStream.Stop();
+}
 
-# ```How to Apply Volume Fade```
+private void OnDestroy()
+{
+   //사용하지 않는 Event를 파괴한다.
+   WaterStream.Destroy();
+}
 
-## 1. Event Volume Fade
+```
 
-## 2. Bus Volume Fade
-
-# ```How to Use Event Callbacks```
 
