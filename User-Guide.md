@@ -38,14 +38,14 @@
 </tr>
 
 <tr>
-<td>${\textsf{\color{#8CF562}FModParamValueRange}}$: <br/>Parameter들의 Min, Max 값이 보관된 구조체입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModParamValueRange}}$: <br/>Parameter들의 Min, Max 값이 보관된 구조체입니다.<br/><br/></td>
 <td>${\textsf{\color{green}FModBGMEventType}}$: <br/>루트폴더 이름이 BGM인 Event들을 나타내는 열거형입니다.<br/><br/></td>
 <td>${\textsf{\color{green}FModSFXEventType}}$: <br/>루트폴더 이름이 SFX인 Event들을 나타내는 열거형입니다.<br/><br/></td>
 <td>${\textsf{\color{green}FModNoGroupEventType}}$: <br/>BGM, SFX로 분류되지 못한 Event들을 나타내는 열거형입니다.<br/><br/></td>
 </tr>
 
 <tr>
-<td>${\textsf{\color{#8CF562}FModParamLabel}}$: <br/>Parameter들의 labled 값이 보관된 구조체입니다.<br/><br/></td>
+<td>${\textsf{\color{green}FModParamLabel}}$: <br/>Parameter들의 labled 값이 보관된 구조체입니다.<br/><br/></td>
 </tr>
 
 </table>
