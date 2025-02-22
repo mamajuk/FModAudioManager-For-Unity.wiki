@@ -13,7 +13,7 @@
 <td><img src="https://github.com/mamajuk/FModAudioManager-For-Unity/blob/main/Wiki_Data/wiki_image(2).png?raw=true"></td>
 </tr></table>
 
-## 2. Connect with FMOD Studio Project
+## 2. Connect with Studio Project
 이제 사용할 **FMOD Studio Project**를 **Unity Project**와 연결할 차례입니다. 메뉴창에서 **FMOD > FMOD Audio Settings**를 눌러 **FMODAudioSettings Editor**를 화면에 띄웁니다. 그리고 **FMODAudioSettings Editor** 상단에 존재하는 돋보기 버튼을 눌러 원하는 **FMOD Studio Project** 의 **.fsPro** 파일을 선택하는 것으로 간단하게 연결할 수 있습니다. 참고로 **FMOD Studio** 아이콘이 새겨진 버튼을 누르면 연결된 **FMOD Studio Project**에 빠르게 접근할 수 있습니다.
 
 <table><tr><td>
